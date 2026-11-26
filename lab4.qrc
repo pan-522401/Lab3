@@ -1,0 +1,7 @@
+<RCC>
+    <qresource prefix="/img">
+        <file alias="login.png">img/login.png</file>
+        <file alias="logout.png">img/logout.png</file>
+        <file alias="loop.png">img/loop.png</file>
+    </qresource>
+</RCC>

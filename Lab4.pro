@@ -36,6 +36,9 @@ FORMS += \
     patientview.ui \
     welcomeview.ui
 
+RESOURCES += \
+    lab4.qrc
+
 # Default rules for deployment.
 qnx: target.path = /tmp/$${TARGET}/bin
 else: unix:!android: target.path = /opt/$${TARGET}/bin
