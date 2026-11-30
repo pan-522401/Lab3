@@ -4,6 +4,8 @@
 #include <QObject>
 #include <QtSql>
 #include <QSqlDatabase>
+#include <QSqlTableModel>
+#include <QItemSelectionModel>
 
 class IDatabase : public QObject
 {
@@ -26,8 +28,16 @@ private:
     QSqlDatabase database;
     void ininDatabase();
 
+public:
+    bool initPatientModel();
+
 signals:
 
+private:
+    QSqlTableModel *patientTabModel; //数据模型
+    QItemSelectionModel *thePatientSelection; //选择模型
+
+    friend class PatientView;
 };
 
 #endif // IDATABASE_H
