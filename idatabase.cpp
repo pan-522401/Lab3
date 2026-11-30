@@ -1,4 +1,6 @@
 #include "idatabase.h"
+#include <QUuid>
+#include <QDateTime>
 
 void IDatabase::ininDatabase()
 {
@@ -32,6 +34,14 @@ int IDatabase::addNewPatient()
                                QModelIndex()); //在末尾添加一个记录
     QModelIndex curIndex = patientTabModel->index(patientTabModel->rowCount() - 1,
                                                   1); //创建最后一行的ModelIndex
+
+    int curRecNo = curIndex.row();
+    patientTabModel->setData(
+        patientTabModel->index(curRecNo, patientTabModel->fieldIndex("CREATEDTIMESTAMP")),
+        QDateTime::currentDateTime().toString("yyyy-MM-dd"));
+    patientTabModel->setData(
+        patientTabModel->index(curRecNo, patientTabModel->fieldIndex("ID")),
+        QUuid::createUuid().toString(QUuid::WithoutBraces));
 
     return curIndex.row();
 }
