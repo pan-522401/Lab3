@@ -28,16 +28,17 @@ private:
     QSqlDatabase database;
     void ininDatabase();
 
-public:
-    bool initPatientModel();
-
 signals:
 
-private:
+public:
+    bool initPatientModel();
     QSqlTableModel *patientTabModel; //数据模型
     QItemSelectionModel *thePatientSelection; //选择模型
 
-    friend class PatientView;
+    bool searchPatient(QString filter);
+    bool deleteCurrentPatient();
+    bool submitPatientEdit();
+    void revertPatientEdit();
 };
 
 #endif // IDATABASE_H
