@@ -35,6 +35,7 @@ public:
     QSqlTableModel *patientTabModel; //数据模型
     QItemSelectionModel *thePatientSelection; //选择模型
 
+    int addNewPatient();
     bool searchPatient(QString filter);
     bool deleteCurrentPatient();
     bool submitPatientEdit();
