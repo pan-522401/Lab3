@@ -3,5 +3,9 @@
         <file alias="login.png">img/login.png</file>
         <file alias="logout.png">img/logout.png</file>
         <file alias="loop.png">img/loop.png</file>
+        <file alias="search.png">img/search.png</file>
+        <file alias="new.png">img/new.png</file>
+        <file alias="delete.png">img/delete.png</file>
+        <file alias="edit.png">img/edit.png</file>
     </qresource>
 </RCC>
